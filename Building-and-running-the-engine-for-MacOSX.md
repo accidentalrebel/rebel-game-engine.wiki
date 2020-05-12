@@ -20,6 +20,11 @@ Clone the repository and enter the directory:
   % git clone git@github.com:accidentalrebel/rebel-game-engine.git 
   % cd rebel-game-engine/
   ```
+
+You'll need to create some directories to be used for builds:
+```
+% mkdir tmp libs output
+```
   
 Build the engine as a library:
 
