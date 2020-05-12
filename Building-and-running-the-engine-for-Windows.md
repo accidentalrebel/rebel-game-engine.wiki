@@ -1,13 +1,14 @@
 # UNDER CONSTRUCTION
 For this example, we'll be using the [Chocolatey package manager](https://chocolatey.org/).
 
-Install the needed packages. 
+Install the needed packages from Powershell.
 
 ```cmd
 > choco install git make mingw glfw3
 > choco install chicken --version 5.2.0
-> refreshenv
 ```
+
+Add `c:\tools\chicken\bin` to the `PATH` of your environment variables.
 
 Install the needed dependencies for scripting:
 
