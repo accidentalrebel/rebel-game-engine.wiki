@@ -62,7 +62,7 @@ This will install the package in `c:/tools/chicken/`
 ## chicken-install does not work
 Ìf running `chicken-install -v bind`does not work from Powershell try running the command from `msys2.
 
-## Cannot find -glfw or -glfw3
+## Cannot find -glfw
 It is possible that it cannot find the `libglfw3.a`file. Make sure that it is found in the following location:
 
 > c:\tools\msys64\mingw64\lib
