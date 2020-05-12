@@ -26,7 +26,7 @@ Build the engine as a library:
 Run the engine (Runs whatever code is in `scripts/game.scm`):
 
   ``` bash
-  $ make PLATFORM=windows
+  $ make PLATFORM=linux
   ```
 
 Congratulations, you are now ready to start working!
