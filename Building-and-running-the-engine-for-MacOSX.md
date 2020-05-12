@@ -1,4 +1,4 @@
-We'll be using the [Homebrew package manager](https://brew.sh/) to compile and build the files. You'll also be needing [clang](https://clang.llvm.org/get_started.html0 for compiling, which should already be on your machine if [Xcode](https://developer.apple.com/xcode/) is installed.
+We'll be using the [Homebrew package manager](https://brew.sh/) to compile and build the files. You'll also be needing [clang](https://clang.llvm.org/get_started.html) for compiling, which should already be on your machine if [Xcode](https://developer.apple.com/xcode/) is installed.
 
 Install the needed packages:
 * glfw - For graphics, input, and window handling
