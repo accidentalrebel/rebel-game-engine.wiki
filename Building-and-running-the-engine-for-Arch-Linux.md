@@ -31,6 +31,10 @@ Run the engine (Runs whatever code is in `scripts/game.scm`):
   $ make
   ```
 
+Congratulations, you are now ready to start working!
+
+***
+
 ### Above code not working?
 Because of package naming conflicts, the `chicken` package may be invoked with `csc` or `chicken-csc`. To test, try the command below:
 
@@ -49,5 +53,4 @@ To fix this, open the `Makefile` and change the value of `CSC = csc` to `CSC = c
 make
 ```
 
-Congratulations, you are now ready to start working!
 
