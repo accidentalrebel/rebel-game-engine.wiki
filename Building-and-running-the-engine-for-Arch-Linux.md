@@ -16,8 +16,6 @@ Clone the repository and enter the directory:
   $ git clone git@github.com:accidentalrebel/rebel-game-engine.git 
   $ cd rebel-game-engine/
   ```
-
-
   
 Build the engine as a library:
 
@@ -28,7 +26,7 @@ Build the engine as a library:
 Run the engine (Runs whatever code is in `scripts/game.scm`):
 
   ``` bash
-  $ make
+  $ make PLATFORM=windows
   ```
 
 Congratulations, you are now ready to start working!
