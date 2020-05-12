@@ -4,7 +4,8 @@ For this example, we'll be using the [Chocolatey package manager](https://chocol
 Install the needed packages. 
 
 ```cmd
-> choco install git make chicken
+> choco install git make mingw glfw3
+> choco install chicken --version 5.2.0
 ```
 
 Install the needed dependencies for scripting:
