@@ -5,4 +5,4 @@ Make sure to install the following items using your preferred package manager (T
   * [chicken-scheme](https://www.call-cc.org/) - For Lisp Scheme scripting
 
 Download, compile, and run
-* For Arch Linux
+* [For Arch Linux](Building-and-running-the-engine-for-Arch-Linux)
