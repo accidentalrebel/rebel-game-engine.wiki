@@ -6,3 +6,4 @@ Make sure to install the following items using your preferred package manager (T
 
 Download, compile, and run
 * [For Arch Linux](Building-and-running-the-engine-for-Arch-Linux)
+* [For Windows](Building-and-running-the-engine-for-Windows)
