@@ -9,6 +9,14 @@ Make sure that `msys2`is installed. If you are unfamiliar with it, there are thr
 
 Use the first one `Msys2 Msys`, for this whole setup process.
 
+Install the needed packages:
+* make - Used for executing Make files
+* gcc - For compiling
+* mingw-x86_64-glfw - Mingw version of GLFW. For graphics, input and window handling.
+```
+$ pacman -S make gcc mingw64/mingw-w64-x86_64-glfw  
+```
+
 Download the chicken-scheme v5.2.0 source code found [here](https://code.call-cc.org/). Chicken-scheme is used to allow scripting for the engine.
 
 Place this anywhere and extract it using the following code inside the terminal:
@@ -17,10 +25,7 @@ Place this anywhere and extract it using the following code inside the terminal:
 $ tar -xf chicken-5.2.0.tar.gz
 $ cd chicken-5.2.0/
 ```
-Install the needed packages:
-```
-$ pacman -S make gcc
-```
+
 Then start make with:
 ```
 $ make PLATFORM=cygwin install
@@ -44,10 +49,6 @@ Build the engine as a library:
   ```bash
   $ make build
   ```
-Before we could run the engine we need to install `glfw`. This is in charge of graphics, events, and input for the engine.
-```
-$ pacman -S mingw64/mingw-w64-x86_64-glfw  
-```
 Run the engine (Runs whatever code is in `scripts/game.scm`):
 
   ``` bash
