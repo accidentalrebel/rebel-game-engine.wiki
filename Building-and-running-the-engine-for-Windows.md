@@ -15,3 +15,22 @@ Install the needed dependencies for scripting:
   ```bash
   # chicken-install -v bind
   ```
+
+If the above does not install, refer to the troubleshooting section below.
+
+# Troubleshooting
+## Chicken weirdness. Chicken does not work. Complains of missing packages
+* Uninstall the `chicken` package downloaded by Chocolatey
+```bash
+> choco uninstall chicken
+```
+* Download the chicken package from their website.
+* Extract the `tar.gz`file and enter the created folder.
+* Using `msys2` terminal (This will already be installed, thanks to Chocolatey) enter the command below
+```
+$ make PLATFORM=cygwin install
+```
+This will install the package in `c:/tools/chicken/`
+
+## chicken-install does not work
+Ìf running `chicken-install -v bind`does not work from Powershell try running the command from `msys2.
