@@ -1,8 +1,11 @@
 Install the needed packages:
+* glfw-x11 - X11 version of GLFW. For graphics, input, and windo handling.
+* binutils - Collection of tools (like GCC) needed for building
+* chicken - For lisp scheme scripting
 
-  ```bash
-  # pacman -S glfw-x11 binutils chicken
-  ```
+```bash
+# pacman -S glfw-x11 binutils chicken
+```
   
 Install the needed dependencies for scripting:
 
