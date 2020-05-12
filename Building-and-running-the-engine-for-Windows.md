@@ -8,7 +8,7 @@ Install the needed packages from Powershell.
 > choco install chicken --version 5.2.0
 ```
 
-Add `c:\tools\chicken\bin` to the `PATH` of your environment variables.
+Add `c:\tools\chicken\bin\` to the `PATH` of your environment variables. Don't forget the trailing "\".
 
 Install the needed dependencies for scripting:
 
