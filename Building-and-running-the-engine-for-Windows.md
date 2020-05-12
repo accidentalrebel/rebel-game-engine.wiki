@@ -67,4 +67,6 @@ It is possible that it cannot find the `libglfw3.a`file. Make sure that it is fo
 
 > c:\tools\msys64\mingw64\lib
 
-If this file is located elsewhere then update the makefile variable `MINGW_LIB_DIR`. Take note of the correct use of slashes. For example, if the file is located in `c:\mysys64\ming64\lib` then the value should be `/c/mysys64/ming64/lib`
+If this file is located elsewhere then update the variable `MINGW_LIB_DIR` inside `Makefile`. 
+
+Take note of the correct use of slashes. For example, if the file is located in `c:\mysys64\ming64\lib` then the value should be `/c/mysys64/ming64/lib`
