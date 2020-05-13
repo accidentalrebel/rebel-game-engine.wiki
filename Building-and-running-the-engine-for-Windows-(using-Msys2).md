@@ -47,7 +47,7 @@ Clone the repository and enter the directory:
 Build the engine as a library:
 
   ```bash
-  $ make build
+  $ make build PLATFORM=windows
   ```
 Run the engine (Runs whatever code is in `scripts/game.scm`):
 
@@ -55,3 +55,5 @@ Run the engine (Runs whatever code is in `scripts/game.scm`):
   $ make PLATFORM=windows
   ```
 Congratulations, you are now ready to start working!
+
+> Note: To avoid having to specify `PLATFORM` every time you make a build, you can change the variable `PLATFORM=` inside the `Makefile`.
