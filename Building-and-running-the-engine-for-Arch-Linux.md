@@ -23,7 +23,7 @@ Clone the repository and enter the directory:
 Build the engine as a library:
 
   ```bash
-  $ make build
+  $ make build PLATFORM=linux
   ```
   
 Run the engine (Runs whatever code is in `scripts/game.scm`):
@@ -33,6 +33,8 @@ Run the engine (Runs whatever code is in `scripts/game.scm`):
   ```
 
 Congratulations, you are now ready to start working!
+
+> Note: To avoid having to specify `PLATFORM` every time you make a build, you can change the variable `PLATFORM=` inside the `Makefile`.
 
 ***
 
@@ -51,7 +53,7 @@ Then it means that it's picking up the wrong binary.
 To fix this, open the `Makefile` and change the value of `CSC = csc` to `CSC = chicken-csc`. Then run `make` again.
 
 ```bash
-make
+make PLATFORM=linux
 ```
 
 
