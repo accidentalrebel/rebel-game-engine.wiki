@@ -1,6 +1,6 @@
 For this example, we'll be using the [Msys2](https://www.msys2.org/) building platform to build and run our engine. 
 
-> There are other ways of going about this but this is the one that I managed to get working. In the future, I will try to make a Visual Studio solution approach. -Karlo
+> There are other ways of going about this but this is the one that I managed to get working. In the future, I will try to make a Visual Studio solution approach.
 
 Make sure that `msys2`is installed. If you are unfamiliar with it, there are three types of `msys2` terminals when you search for it via the Start button.
 * Msys2 Msys
