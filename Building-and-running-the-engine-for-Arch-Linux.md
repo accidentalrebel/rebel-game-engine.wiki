@@ -4,13 +4,13 @@ Install the needed packages:
 * chicken - For lisp scheme scripting
 
 ```bash
-# pacman -S glfw-x11 binutils chicken
+# pacman -S glfw-x11 binutils assimp chicken
 ```
   
 Install the needed dependencies for scripting:
 
   ```bash
-  # chicken-install -v bind
+  # chicken-install -v bind srfi-1 foreigners
   ```
   
 Clone the repository and enter the directory:
@@ -19,6 +19,8 @@ Clone the repository and enter the directory:
   $ git clone git@github.com:accidentalrebel/rebel-game-engine.git 
   $ cd rebel-game-engine/
   ```
+
+Also make sure that the following directories are present (output, tmp, libs). If not, create them.
   
 Build the engine as a library:
 
